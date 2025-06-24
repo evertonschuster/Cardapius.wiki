@@ -27,6 +27,8 @@
 - Tamanhos (ex: pizza P, M, G)
 - Adicionais (ex: borda recheada, queijo extra)
 - Preço adicional por variação
+- SubItem/Sabores diponiveis
+- Acompanhamentos, como batata, molho etc
 
 ### 5. Disponibilidade
 - Disponibilidade por dia/horário (ex: promoções de segunda a sexta)
