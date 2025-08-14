@@ -64,6 +64,10 @@
 - Comprovante de venda
 - Nota fiscal (opcional)
 
+# Finalizar Venda
+Suportar arredondamento para simplificar troco
+Suportar a finalização da venda com o pagamento de outras duplicatas a receber
+
 ## ⚙️ Requisitos Não Funcionais
 
 - Interface rápida e intuitiva
